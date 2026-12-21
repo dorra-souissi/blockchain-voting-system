@@ -16,8 +16,6 @@ Fonctionnement :
 6. Seuls les jurys peuvent consulter les résultats.
 7. Seuls les jurys peuvent supprimer (désactiver) les produits.
 
-
-
 2. **Code Solidity**
 
 // SPDX-License-Identifier: MIT
