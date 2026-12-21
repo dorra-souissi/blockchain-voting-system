@@ -1,4 +1,5 @@
-**Énoncé**
+**Énoncé :**
+
 Nom du contrat : VotingProduct
 
 Objectif :
