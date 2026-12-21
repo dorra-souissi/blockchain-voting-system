@@ -1,4 +1,4 @@
-1. **Énoncé**
+**Énoncé**
 Nom du contrat : VotingProduct
 
 Objectif :
@@ -15,8 +15,9 @@ Fonctionnement :
 5. Les utilisateurs normaux ont un seul vote.
 6. Seuls les jurys peuvent consulter les résultats.
 7. Seuls les jurys peuvent supprimer (désactiver) les produits.
+_______________________________________________________________________________________________________________________________
 
-2. **Code Solidity**
+**Code Solidity**
 
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.0;
